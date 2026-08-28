@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+  REBRAND CHECKLIST: this is a plain static file (not built by Vite/Tailwind),
+  so it can't read src/config/site.ts automatically. Update the brand name
+  and colors below by hand for each client, same as index.html.
+-->
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 | RULE</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fffdf9;
+        color: #241a14;
+        font-family: "Tajawal", sans-serif;
+        text-align: center;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .wrap {
+        max-width: 480px;
+      }
+      .code {
+        font-family: "Playfair Display", serif;
+        font-weight: 900;
+        font-size: 88px;
+        line-height: 1;
+        color: #b5893f;
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-family: "Playfair Display", serif;
+        font-weight: 700;
+        font-size: 24px;
+        margin: 0 0 12px;
+      }
+      p {
+        font-size: 15px;
+        line-height: 1.7;
+        color: rgba(36, 26, 20, 0.7);
+        margin: 0 0 28px;
+      }
+      a.btn {
+        display: inline-block;
+        background: #b5893f;
+        color: #fffdf9;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 15px;
+        padding: 14px 32px;
+        border-radius: 999px;
+        transition: background 0.2s ease;
+      }
+      a.btn:hover {
+        background: #7d5c25;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <p class="code">404</p>
+      <h1>الصفحة غير موجودة</h1>
+      <p>يبدو أن هذه الصفحة غير موجودة. الرابط قد يكون قديمًا أو تمت كتابته بشكل خاطئ.</p>
+      <a class="btn" href="/">العودة إلى RULE</a>
+    </div>
+  </body>
+</html>
